@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Faisal Alwakeel – IT Business Analyst</title>
+<meta name="description" content="Faisal Alwakeel, IT Business Analyst in Riyadh. 30+ POS implementations and an Odoo ERP rollout.">
+<meta property="og:title" content="Faisal Alwakeel – IT Business Analyst">
+<meta property="og:description" content="Requirements · UAT · Business process analysis · Riyadh, Saudi Arabia">
+<meta property="og:image" content="photo.jpg">
+<meta name="theme-color" content="#14507a">
+<style>
+:root{
+  --bg:#eef1f5; --card:#ffffff; --ink:#16212e; --muted:#5d6b7a; --line:#e1e6ec;
+  --brand:#14507a; --brand-dk:#0d3a5a; --brand-ink:#ffffff; --soft:#e8f0f6; --gold:#c8902a; --wa:#1f9d55; --r:14px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0c131a; --card:#141d27; --ink:#e6edf4; --muted:#98a7b7; --line:#243242;
+         --brand:#6db3e3; --brand-dk:#9ccdf0; --brand-ink:#07131d; --soft:#172a3a; --gold:#e2ac48; --wa:#34c46f; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:15px/1.5 -apple-system,system-ui,"Segoe UI",Roboto,"Helvetica Neue","Noto Sans Arabic","Noto Sans",Arial,sans-serif}
+html[lang=ar] body{font-family:"Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;line-height:1.7}
+a{color:inherit}
+.page{max-width:600px;margin:0 auto;padding:0 8px 32px}
+html[lang=en] span[lang=ar], html[lang=ar] span[lang=en]{display:none}
+
+/* top bar like LinkedIn header */
+.top{display:flex;justify-content:space-between;align-items:center;padding:10px 8px}
+.brandmark{display:grid;place-items:center;width:34px;height:34px;border-radius:6px;background:var(--brand);color:var(--brand-ink);font-weight:800;font-size:15px;direction:ltr}
+.lang{border:1px solid var(--muted);background:transparent;color:var(--muted);font:inherit;font-weight:600;
+  font-size:14px;padding:5px 14px;border-radius:999px;cursor:pointer;min-height:36px}
+.lang:hover{background:rgba(0,0,0,.06);border-color:var(--ink);color:var(--ink)}
+
+/* card = LinkedIn section */
+.hero, section{background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-top:8px}
+section{padding:16px 16px 12px}
+.hero{overflow:hidden}
+.cover{height:110px;border-bottom:3px solid var(--gold);background:
+  repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 18px),
+  radial-gradient(circle at 88% 30%,rgba(200,144,42,.35) 0 6px,transparent 7px),
+  radial-gradient(circle at 80% 62%,rgba(255,255,255,.18) 0 4px,transparent 5px),
+  linear-gradient(120deg,#0b2a45,#14507a 65%,#1e6a9c)}
+.photo{width:132px;height:132px;border-radius:50%;object-fit:cover;display:block;margin:-76px 0 0 16px;
+  border:4px solid var(--card);background:var(--soft);position:relative}
+html[lang=ar] .photo{margin:-76px 16px 0 0}
+.hero-body{padding:8px 16px 16px}
+h1{margin:4px 0 0;font-size:24px;line-height:1.25;font-weight:600}
+.role{margin:2px 0 0;font-size:16px;color:var(--ink)}
+.loc{margin:4px 0 0;color:var(--muted);font-size:14px}
+.lead{margin:10px 0 0;font-size:14.5px;color:var(--ink)}
+.now{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:13.5px;font-weight:600;
+  color:var(--ink);background:var(--soft);padding:6px 12px;border-radius:8px}
+.now i{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none}
+
+/* LinkedIn pill buttons */
+.primary{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;margin-top:14px;border-radius:999px;
+  text-decoration:none;font-weight:600;font-size:16px;background:var(--brand);color:var(--brand-ink)}
+.primary:hover{background:var(--brand-dk)}
+.primary svg{width:20px;height:20px}
+.icons{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.ic{display:flex;align-items:center;justify-content:center;gap:6px;min-height:40px;border-radius:999px;
+  text-decoration:none;font-size:13.5px;font-weight:600;color:var(--brand);border:1px solid var(--brand);background:transparent}
+.ic:hover{background:var(--soft)}
+.ic svg{width:18px;height:18px;flex:none}
+@media (max-width:420px){.icons{grid-template-columns:1fr 1fr}}
+
+h2{font-size:19px;font-weight:700;margin:0 0 14px;padding-bottom:8px;position:relative}
+h2::after{content:"";position:absolute;bottom:0;inset-inline-start:0;width:28px;height:3px;border-radius:2px;background:var(--gold)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.stat{padding:4px 8px;text-align:center;border-inline-start:1px solid var(--line)}
+.stat:first-child{border-inline-start:0}
+.stat b{display:block;font-size:22px;line-height:1.2;color:var(--brand);font-weight:700}
+.stat span{display:block;margin-top:4px;font-size:13px;color:var(--muted);line-height:1.35}
+.stat b span{display:inline;margin:0;font-size:inherit;color:inherit;line-height:inherit}
+
+/* how I work */
+.how{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;counter-reset:s}
+.step b{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600}
+.step b::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:24px;height:24px;border-radius:50%;
+  background:var(--soft);color:var(--brand);font-size:13px;font-weight:700;flex:none}
+.step span{display:block;margin-top:4px;font-size:13.5px;color:var(--muted);line-height:1.45}
+
+/* projects like LinkedIn experience entries */
+.proj{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:0}
+.logo{width:44px;height:44px;border-radius:12px;background:var(--soft);color:var(--brand);display:grid;place-items:center}
+.logo svg{width:24px;height:24px}
+.proj-head{display:block}
+.proj h3{margin:0;font-size:16px;font-weight:600}
+.tag{display:block;font-size:13.5px;color:var(--muted);margin-top:1px;direction:ltr;text-align:start}
+html[lang=ar] .tag{text-align:right}
+.steps{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.steps li{font-size:14.5px}
+.steps em{font-style:normal;font-weight:600;color:var(--ink)}
+.steps em::after{content:": "}
+.steps .res{color:var(--ink);font-weight:600}
+.steps li.r{background:var(--soft);border-radius:6px;padding:6px 10px}
+
+.more{background:transparent;border:0;padding:8px 0 0}
+.more a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;text-decoration:none;
+  font-weight:600;font-size:16px;border-radius:999px;border:1px solid var(--brand);color:var(--brand);background:var(--card)}
+.more a:hover{background:var(--soft)}
+.more svg{width:18px;height:18px}
+
+footer{margin-top:16px;text-align:center;color:var(--muted);font-size:12.5px}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="top">
+    <span></span>
+    <button class="lang" id="langBtn" type="button">
+      <span lang="en">العربية</span><span lang="ar">English</span>
+    </button>
+  </div>
+
+  <header class="hero">
+    <div class="cover" aria-hidden="true"></div>
+    <img class="photo" src="photo.jpg" width="124" height="124" alt="Faisal Alwakeel">
+    <div class="hero-body">
+      <h1><span lang="en">Faisal Alwakeel</span><span lang="ar">فيصل الوكيل</span></h1>
+      <p class="role"><span lang="en">IT Business Analyst</span><span lang="ar">محلل أعمال تقنية المعلومات</span></p>
+      <p class="loc"><span lang="en">Riyadh, Saudi Arabia</span><span lang="ar">الرياض، المملكة العربية السعودية</span></p>
+      <p class="lead">
+        <span lang="en">I interview the people who run the process, separate stated requests from real business needs, and train users so the system fits the business from day one.</span>
+        <span lang="ar">أقابل من يديرون العمل، وأميّز بين الطلب المعلن والاحتياج الفعلي، وأدرّب المستخدمين ليعمل النظام كما يحتاجه العمل من اليوم الأول.</span>
+      </p>
+
+      <div><span class="now"><i></i><span lang="en">Now: studying for ECBA (IIBA)</span><span lang="ar">حالياً: أدرس لشهادة ECBA من IIBA</span></span></div>
+      <a class="primary" href="faisal-alwakeel.vcf" download="Faisal Alwakeel.vcf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"/></svg><span lang="en">Save my contact</span><span lang="ar">احفظ جهة الاتصال</span></a>
+      <div class="icons">
+        <a class="ic" href="tel:+966550100474"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span lang="en">Call</span><span lang="ar">اتصال</span></a>
+        <a class="ic wa" href="https://wa.me/966550100474" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg><span lang="en">WhatsApp</span><span lang="ar">واتساب</span></a>
+        <a class="ic" href="https://www.linkedin.com/in/faisal-alwakeel" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg><span lang="en">LinkedIn</span><span lang="ar">لينكدإن</span></a>
+        <a class="ic" href="mailto:faisal.alwakeel9@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span lang="en">Email</span><span lang="ar">البريد</span></a>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <h2><span lang="en">At a glance</span><span lang="ar">نظرة سريعة</span></h2>
+    <div class="stats">
+      <div class="stat"><b><span lang="en">~4</span><span lang="ar">4</span></b><span lang="en">years in business analysis</span><span lang="ar">سنوات تقريباً في تحليل الأعمال</span></div>
+      <div class="stat"><b><bdo dir="ltr">30+</bdo></b><span lang="en">POS implementations</span><span lang="ar">مشروع نقاط بيع</span></div>
+      <div class="stat"><b><bdo dir="ltr">30+</bdo></b><span lang="en">staff trained on ERP</span><span lang="ar">موظفاً درّبتهم على ERP</span></div>
+    </div>
+  </section>
+
+
+  <section>
+    <h2><span lang="en">How I work</span><span lang="ar">طريقة عملي</span></h2>
+    <div class="how">
+      <div class="step"><b><span lang="en">Interview</span><span lang="ar">أقابل</span></b><span><span lang="en">Talk to the people who run the process.</span><span lang="ar">أتحدث مع من يديرون العمل فعلياً.</span></span></div>
+      <div class="step"><b><span lang="en">Map</span><span lang="ar">أرسم</span></b><span><span lang="en">Draw the process and find the gaps.</span><span lang="ar">أرسم سير العمل وأحدد الفجوات.</span></span></div>
+      <div class="step"><b><span lang="en">Test</span><span lang="ar">أختبر</span></b><span><span lang="en">Check the system with users before go-live (UAT).</span><span lang="ar">أختبر النظام مع المستخدمين قبل الإطلاق.</span></span></div>
+      <div class="step"><b><span lang="en">Train</span><span lang="ar">أدرّب</span></b><span><span lang="en">Train users so the system is used from day one.</span><span lang="ar">أدرّب المستخدمين ليُستخدم النظام من اليوم الأول.</span></span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span lang="en">Selected work</span><span lang="ar">نماذج من أعمالي</span></h2>
+
+    <article class="proj">
+      <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></div>
+      <div>
+      <div class="proj-head">
+        <h3><span lang="en">Finding the real need</span><span lang="ar">اكتشاف الاحتياج الحقيقي</span></h3>
+        <span class="tag">POS · F&amp;B</span>
+      </div>
+      <ul class="steps">
+        <li><em><span lang="en">Problem</span><span lang="ar">المشكلة</span></em>
+          <span><span lang="en">A 4-branch food operator asked for “a cashier”.</span><span lang="ar">مشغّل أطعمة بـ 4 فروع طلب "كاشير".</span></span></li>
+        <li><em><span lang="en">I did</span><span lang="ar">ما فعلته</span></em>
+          <span><span lang="en">Interviewed the owner and staff and found it needed all food lines in one system.</span><span lang="ar">قابلت المالك والموظفين، ووجدت أنه يحتاج كل خطوط الطعام في نظام واحد.</span></span></li>
+        <li class="r"><em><span lang="en">Result</span><span lang="ar">النتيجة</span></em>
+          <span class="res"><span lang="en">500+ daily receipts recorded in full detail.</span><span lang="ar">أكثر من 500 فاتورة يومية تُسجَّل بالتفصيل.</span></span></li>
+      </ul>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/></svg></div>
+      <div>
+      <div class="proj-head">
+        <h3><span lang="en">Testing prices before go-live</span><span lang="ar">اختبار الأسعار قبل الإطلاق</span></h3>
+        <span class="tag">ERP · UAT</span>
+      </div>
+      <ul class="steps">
+        <li><em><span lang="en">Problem</span><span lang="ar">المشكلة</span></em>
+          <span><span lang="en">The wholesale price file had to be right before the new ERP went live.</span><span lang="ar">ملف أسعار الجملة يجب أن يكون صحيحاً قبل إطلاق النظام الجديد.</span></span></li>
+        <li><em><span lang="en">I did</span><span lang="ar">ما فعلته</span></em>
+          <span><span lang="en">Built test cases with the sales team that checked prices against past invoices.</span><span lang="ar">بنيت حالات اختبار مع فريق المبيعات لمطابقة الأسعار مع الفواتير السابقة.</span></span></li>
+        <li class="r"><em><span lang="en">Result</span><span lang="ar">النتيجة</span></em>
+          <span class="res"><span lang="en">About 9% of prices corrected, covering the largest account.</span><span lang="ar">تصحيح نحو 9% من الأسعار، وشملت أكبر حساب.</span></span></li>
+      </ul>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1"/><circle cx="4" cy="12" r="1"/><circle cx="4" cy="18" r="1"/></svg></div>
+      <div>
+      <div class="proj-head">
+        <h3><span lang="en">Cleaning the item list</span><span lang="ar">تنظيف قائمة الأصناف</span></h3>
+        <span class="tag">ERP · Data</span>
+      </div>
+      <ul class="steps">
+        <li><em><span lang="en">Problem</span><span lang="ar">المشكلة</span></em>
+          <span><span lang="en">The same raw materials were entered many times under different names.</span><span lang="ar">نفس المواد الخام مسجّلة عدة مرات بأسماء مختلفة.</span></span></li>
+        <li><em><span lang="en">I did</span><span lang="ar">ما فعلته</span></em>
+          <span><span lang="en">Initiated a naming standard and agreed it with purchasing and production.</span><span lang="ar">بادرت بمعيار تسمية موحّد واعتمدته مع المشتريات والإنتاج.</span></span></li>
+        <li class="r"><em><span lang="en">Result</span><span lang="ar">النتيجة</span></em>
+          <span class="res"><span lang="en">1,000+ raw materials merged to about 500.</span><span lang="ar">دمج أكثر من 1,000 مادة خام إلى نحو 500</span></span></li>
+      </ul>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 6-6"/></svg></div>
+      <div>
+      <div class="proj-head">
+        <h3><span lang="en">Making hidden losses visible</span><span lang="ar">كشف الخسائر المخفية</span></h3>
+        <span class="tag">POS · Reporting</span>
+      </div>
+      <ul class="steps">
+        <li><em><span lang="en">Problem</span><span lang="ar">المشكلة</span></em>
+          <span><span lang="en">Owners could not tell if stock, sales and cash matched.</span><span lang="ar">الملّاك لا يعرفون هل المخزون والمبيعات والنقد متطابقة.</span></span></li>
+        <li><em><span lang="en">I did</span><span lang="ar">ما فعلته</span></em>
+          <span><span lang="en">Defined stock count and sales reports that match stock, sales and cash.</span><span lang="ar">حدّدت تقارير جرد ومبيعات تطابق المخزون والمبيعات والنقد.</span></span></li>
+        <li class="r"><em><span lang="en">Result</span><span lang="ar">النتيجة</span></em>
+          <span class="res"><span lang="en">About 20% of clients uncovered hidden stock losses.</span><span lang="ar">نحو 20% من العملاء اكتشفوا خسائر مخزون مخفية.</span></span></li>
+      </ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="more">
+    <a href="Faisal_Alwakeel_CV.pdf" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+      <span lang="en">Download CV (PDF)</span><span lang="ar">تحميل السيرة الذاتية (PDF)</span></a>
+  </section>
+
+  <footer>
+    <span lang="en">Arabic (native) · English (professional working proficiency)</span>
+    <span lang="ar">العربية (اللغة الأم) · الإنجليزية (مستوى مهني)</span>
+  </footer>
+</div>
+
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('langBtn');
+  function set(l){ root.lang=l; root.dir=(l==='ar')?'rtl':'ltr';
+    document.title = l==='ar' ? 'فيصل الوكيل – محلل أعمال تقنية المعلومات' : 'Faisal Alwakeel – IT Business Analyst'; }
+  var q=(location.search.match(/[?&]lang=(ar|en)/)||[])[1], saved=null;
+  try{ saved=localStorage.getItem('lang'); }catch(e){}
+  set(q||saved||'en');
+  btn.addEventListener('click',function(){
+    var l=root.lang==='ar'?'en':'ar'; set(l);
+    try{ localStorage.setItem('lang',l); }catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
