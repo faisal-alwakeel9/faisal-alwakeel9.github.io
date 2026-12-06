@@ -7,7 +7,13 @@
 <meta name="description" content="Faisal Alwakeel, IT Business Analyst in Riyadh. 30+ POS implementations and an Odoo ERP rollout.">
 <meta property="og:title" content="Faisal Alwakeel – IT Business Analyst">
 <meta property="og:description" content="Requirements · UAT · Business process analysis · Riyadh, Saudi Arabia">
-<meta property="og:image" content="photo.jpg">
+<meta property="og:image" content="https://faisal-alwakeel9.github.io/photo.jpg">
+<meta property="og:url" content="https://faisal-alwakeel9.github.io/">
+<meta property="og:type" content="profile">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://faisal-alwakeel9.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="photo.jpg">
 <meta name="theme-color" content="#14507a">
 <style>
 :root{
@@ -107,6 +113,19 @@ html[lang=ar] .tag{text-align:right}
 .more a:hover{background:var(--soft)}
 .more svg{width:18px;height:18px}
 
+/* timeline */
+.tl{list-style:none;margin:0;padding:0}
+.tl li{position:relative;padding-inline-start:22px;padding-bottom:14px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;inset-inline-start:4px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--brand)}
+.tl li:not(:last-child)::after{content:"";position:absolute;inset-inline-start:8px;top:19px;bottom:0;width:2px;background:var(--line)}
+.tl b{display:block;font-size:15.5px;font-weight:600}
+.tl span.co{display:block;font-size:14px}
+.tl small{display:block;color:var(--muted);font-size:13px;direction:ltr;text-align:start}
+html[lang=ar] .tl small{text-align:right}
+.edu{display:grid;gap:10px}
+.edu div b{display:block;font-size:15px;font-weight:600}
+.edu div small{display:block;color:var(--muted);font-size:13.5px}
 footer{margin-top:16px;text-align:center;color:var(--muted);font-size:12.5px}
 :focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 </style>
@@ -152,6 +171,17 @@ footer{margin-top:16px;text-align:center;color:var(--muted);font-size:12.5px}
       <div class="stat"><b><bdo dir="ltr">30+</bdo></b><span lang="en">staff trained on ERP</span><span lang="ar">موظفاً درّبتهم على ERP</span></div>
     </div>
   </section>
+
+  <section>
+    <h2><span lang="en">Experience</span><span lang="ar">الخبرة</span></h2>
+    <ul class="tl">
+      <li><b><span lang="en">Business Analyst (Freelance)</span><span lang="ar">محلل أعمال (عمل حر)</span></b>
+        <span class="co">Smart Cash</span><small>01/2023 – <span lang="en">Present</span><span lang="ar">الآن</span></small></li>
+      <li><b><span lang="en">IT Support Specialist – ERP Implementation</span><span lang="ar">أخصائي دعم تقني – تطبيق نظام ERP</span></b>
+        <span class="co"><span lang="en">Al-Jabri Sweets, Pastries &amp; Dates Company</span><span lang="ar">شركة الجابري للحلويات والمعجنات والتمور</span></span><small>10/2025 – 04/2026</small></li>
+    </ul>
+  </section>
+
 
 
   <section>
@@ -239,6 +269,16 @@ footer{margin-top:16px;text-align:center;color:var(--muted);font-size:12.5px}
       </div>
     </article>
   </section>
+
+  <section>
+    <h2><span lang="en">Education &amp; certifications</span><span lang="ar">التعليم والشهادات</span></h2>
+    <div class="edu">
+      <div><b><span lang="en">Bachelor of Information Technology</span><span lang="ar">بكالوريوس تقنية المعلومات</span></b><small><span lang="en">University of Tabuk · 2025</span><span lang="ar">جامعة تبوك · 2025</span></small></div>
+      <div><b><span lang="en">Certified IT Specialist</span><span lang="ar">أخصائي تقنية معلومات معتمد</span></b><small><span lang="en">Saudi Council of Engineers · valid until 03/2029</span><span lang="ar">الهيئة السعودية للمهندسين · سارية حتى 03/2029</span></small></div>
+      <div><b>ECBA – Entry Certificate in Business Analysis</b><small><span lang="en">IIBA · in progress</span><span lang="ar">IIBA · قيد الدراسة</span></small></div>
+    </div>
+  </section>
+
 
 
   <footer>
